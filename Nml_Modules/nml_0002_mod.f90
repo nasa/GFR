@@ -1325,12 +1325,14 @@ subroutine ionml_sem()
     use_improved_SEM_normalization
   !
   ! OPTIONS FOR SEM
-  namelist / nml_sem / use_profile_for_initialization , &
+  namelist / nml_sem / use_improved_SEM_normalization , &
+                       use_profile_for_initialization , &
                        use_random_seed_from_restart   , &
                        use_spherical_eddy_volume      , &
                        include_thermo_fluctuations    , &
                        box_num_eddies_multiplier      , &
-                       use_restart_eddies
+                       use_restart_eddies             , &
+                       tent_function_continuity
   !
 continue
   !
