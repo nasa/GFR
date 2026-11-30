@@ -1,22 +1,29 @@
-./results
-./objects/debug/*
-./objects/optimize/*
-./objects/optimize_aitken/*
-./objects/optimize_athena/*
-./objects/gpu/*
-./modules/debug/*
-./modules/optimize/*
-./modules/optimize_aitken/*
-./modules/optimize_athena/*
-./modules/gpu/*
-./gfr
-./debug_gfr
-./gfr_aitken
-./gfr_athena
-./gfr_gpu
-./grid_files
-./other
-./bin
+# Build object and module files (repo root only)
+/objects/debug/
+/objects/optimize/
+/objects/optimize_aitken/
+/objects/optimize_athena/
+/objects/gpu/
+/modules/debug/
+/modules/optimize/
+/modules/optimize_aitken/
+/modules/optimize_athena/
+/modules/gpu/
+
+# Code executables (repo root only)
+/gfr
+/debug_gfr
+/gfr_aitken
+/gfr_athena
+/gfr_gpu
+
+# Various common directories (repo root only)
+/results/
+/grid_files/
+/other/
+/bin/
+
+# Run scripts and generated data (any directory)
 run.tcsh
 run_gfr.tcsh
 *.log
@@ -24,6 +31,7 @@ residual.dat
 *_KEDR.dat
 Restart_files
 CGNS_files
+
 # Ignore intermediate files in user_manual directory
 doc/user_manual/*.pdf
 doc/user_manual/*.aux
@@ -41,6 +49,8 @@ doc/user_manual/*.rubbercache
 doc/user_manual/.latexmkrc
 doc/user_manual/tikz/*.pdf
 doc/user_manual/tikz/*.aux
+
+# Scratch areas (any directory)
 unversioned
 notes
 TRASH
