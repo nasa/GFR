@@ -1296,6 +1296,8 @@ continue
                 load_restart_file                 , fals                  )
       call set('Restart_File                     ',                       &
                 restart_file                      , ''                    )
+      call set('Reset_Time_and_Iter              ',                       &
+                reset_time_and_iter               , fals                  )
       call iow_footer()
     case ( NMLaction_Read )
       if ( io_has_nml_block(ior,'&nml_initialization') ) then
